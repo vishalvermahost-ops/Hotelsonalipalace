@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Sonali Palace | Best Sea Beach Hotels in Puri</title>
+    
+    <meta name="description" content="Experience the ultimate luxury at Hotel Sonali Palace, one of the best family hotels in Puri with a swimming pool. Enjoy budget hotels near Puri beach and sea-facing views.">
+    <meta name="keywords" content="hotels in puri, puri beach hotels, sea beach hotels in puri, best hotels in puri, sea facing hotels in puri, hotels near jagannath temple puri, budget hotels in puri near beach, best family resort puri beach, hotels in puri marine drive">
+    <meta name="author" content="Hotel Sonali Palace">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hotel Sonali Palace | Best Family Resort Puri Beach">
+    <meta property="og:description" content="Book your stay at our world-class resort. Budget-friendly, luxury sea view hotels near Jagannath Temple, Puri.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Hotel Sonali Palace",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+      "description": "Premium sea facing hotel in Puri near the beach and Jagannath Temple.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gopalballav road, hotel lane",
+        "addressLocality": "Puri",
+        "addressRegion": "Odisha",
+        "postalCode": "752001",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919813474426",
+      "url": "https://www.hotelsonalipalace.com",
+      "starRating": { "@type": "Rating", "ratingValue": "4.5" },
+      "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary: #0A2540; 
+            --secondary: #D4AF37; 
+            --text-dark: #333333;
+            --text-light: #F8F9FA;
+            --bg-light: #FDFDFD;
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.18);
+            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+            --transition: all 0.3s ease-in-out;
+        }
+
+        /* Global Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; color: var(--text-dark); background-color: var(--bg-light); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary); }
+
+        /* Luxury Preloader */
+        #preloader { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: var(--primary); z-index: 9999; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: opacity 0.6s ease, visibility 0.6s; }
+        .loader-ring { border: 4px solid rgba(212, 175, 55, 0.2); border-top: 4px solid var(--secondary); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; margin-bottom: 20px; }
+        .loader-text { color: var(--secondary); font-family: 'Playfair Display', serif; font-size: 1.5rem; letter-spacing: 2px; animation: pulse 1.5s infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* Utilities & Glassmorphism */
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 4rem 0; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 1rem; position: relative; }
+        .section-title::after { content: ''; display: block; width: 80px; height: 3px; background: var(--secondary); margin: 10px auto; }
+        
+        .btn { display: inline-block; padding: 12px 28px; background: var(--secondary); color: #fff; text-decoration: none; font-weight: 500; border-radius: 30px; transition: var(--transition); border: 2px solid var(--secondary); cursor: pointer; text-align: center; }
+        .btn:hover { background: transparent; color: var(--secondary); }
+        
+        .glass-panel { background: var(--glass-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow); border-radius: 15px; }
+
+        /* Header & Navigation */
+        header { position: fixed; top: 0; width: 100%; z-index: 1000; transition: var(--transition); padding: 1rem 0; }
+        header.scrolled { background: var(--glass-bg); backdrop-filter: blur(10px); box-shadow: var(--glass-shadow); padding: 0.5rem 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; width: 90%; max-width: 1200px; margin: 0 auto; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 2rem; }
+        .nav-links li a { text-decoration: none; color: var(--primary); font-weight: 500; font-size: 1rem; transition: var(--transition); cursor: pointer; }
+        .nav-links li a:hover, .nav-links li a.active { color: var(--secondary); }
+        .hamburger { display: none; cursor: pointer; font-size: 1.5rem; color: var(--primary); }
+
+        /* Hero Banner */
+        .hero { height: 100vh; background: linear-gradient(rgba(10, 37, 64, 0.6), rgba(10, 37, 64, 0.6)), url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding-top: 80px; }
+        .hero h1 { color: #fff; font-size: 4rem; margin-bottom: 1rem; animation: fadeInDown 1s ease; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; animation: fadeInUp 1s ease; }
+
+        /* Smart Booking Bar */
+        .booking-bar { position: relative; margin-top: -50px; z-index: 10; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; }
+        .booking-bar input, .booking-bar select { padding: 12px; border: 1px solid #ccc; border-radius: 5px; font-family: 'Poppins'; flex: 1; min-width: 150px; background: #fff; }
+
+        /* SPA Routing Classes */
+        .page-section { display: none; animation: fadeIn 0.5s ease; }
+        .page-section.active { display: block; }
+
+        /* Floating Buttons & Sticky Mobile Bar */
+        .fab-container { position: fixed; bottom: 30px; right: 30px; z-index: 999; display: flex; flex-direction: column; gap: 15px; }
+        .fab { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; text-decoration: none; box-shadow: 0 4px 15px rgba(0,0,0,0.2); transition: var(--transition); }
+        .fab-wa { background: #25D366; } .fab-call { background: var(--primary); } .fab:hover { transform: scale(1.1); }
+        
+        .mobile-book-bar { display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: var(--glass-bg); backdrop-filter: blur(15px); padding: 12px 20px; box-shadow: 0 -5px 20px rgba(0,0,0,0.1); z-index: 998; justify-content: space-between; align-items: center; border-top: 1px solid var(--glass-border); }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { position: absolute; top: 70px; right: -100%; background: var(--glass-bg); backdrop-filter: blur(15px); flex-direction: column; width: 250px; height: 100vh; padding-top: 2rem; transition: 0.4s; }
+            .nav-links.nav-active { right: 0; }
+            .hamburger { display: block; }
+            .hero h1 { font-size: 2.5rem; }
+            .booking-bar { margin-top: 20px; flex-direction: column; }
+            .booking-bar input, .booking-bar select, .booking-bar button { width: 100%; }
+            .mobile-book-bar { display: flex; }
+            .fab-container { bottom: 80px; } /* Push FAB up so it doesn't overlap mobile bar */
+            .footer-grid { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">SONALI PALACE</div>
+    </div>
+
+    <header id="main-header">
+        <nav>
+            <a href="#home" class="logo">Sonali Palace</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active" id="nav-home">Home</a></li>
+                <li><a href="#rooms" id="nav-rooms">Our Rooms</a></li>
+                <li><a href="#services" id="nav-services">Services</a></li>
+                <li><a href="#gallery" id="nav-gallery">Gallery</a></li>
+                <li><a href="#contact" id="nav-contact">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main id="app">
+
+        <section id="home" class="page-section active">
+            
+            <div class="hero">
+                <div style="max-width: 800px; padding: 0 20px;">
+                    <h1>Experience the Best Family Resort on Puri Beach</h1>
+                    <p>Luxury sea-facing stays, moments away from the Divine Lord Jagannath Temple.</p>
+                    <a href="#rooms" class="btn">Explore Our Rooms</a>
+                </div>
+            </div>
+
+            <div class="container" style="padding: 0 5%; position: relative;">
+                <div class="booking-bar glass-panel reveal">
+                    <input type="date" id="checkin-date" placeholder="Check-In" aria-label="Check-in Date" required>
+                    <input type="date" id="checkout-date" placeholder="Check-Out" aria-label="Check-out Date" required>
+                    <select id="guest-count" aria-label="Number of Guests">
+                        <option value="1 Guest">1 Guest</option>
+                        <option value="2 Guests" selected>2 Guests</option>
+                        <option value="3 Guests">3 Guests</option>
+                        <option value="4+ Guests">4+ Guests</option>
+                    </select>
+                    <button class="btn" onclick="smartWhatsAppBook()" style="width: auto;">Check Rates</button>
+                </div>
+            </div>
+
+            <div class="container reveal" style="padding-top: 2rem; padding-bottom: 2rem; text-align: center;">
+                <p style="color: #666; font-size: 0.9rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 1px;">Recognized For Excellence</p>
+                <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; opacity: 0.8; font-size: 1.5rem; color: var(--primary); align-items: center;">
+                    <div style="display: flex; align-items: center; gap: 8px;"><i class="fab fa-google"></i> <span style="font-size: 1rem; font-weight: 600;">4.5/5 Stars</span></div>
+                    <div style="display: flex; align-items: center; gap: 8px;"><i class="fas fa-certificate" style="color: var(--secondary);"></i> <span style="font-size: 1rem; font-weight: 600;">TripAdvisor Top Choice</span></div>
+                    <div style="display: flex; align-items: center; gap: 8px;"><i class="fas fa-shield-alt"></i> <span style="font-size: 1rem; font-weight: 600;">100% Secure Stays</span></div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="padding-top: 2rem;">
+                <h2 class="section-title">Welcome to Hotel Sonali Palace</h2>
+                <div style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; margin-top: 3rem;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <h3 style="margin-bottom: 1rem; font-size: 1.8rem;">Your Ultimate Retreat in Puri</h3>
+                        <p style="margin-bottom: 1rem;">
+                            Nestled perfectly on Gopalballav Road, Hotel Sonali Palace stands as one of the premier <strong>sea beach hotels in Puri</strong>. Whether you are seeking a spiritual journey to the Jagannath Temple or a tranquil escape by the Bay of Bengal, our flagship property offers an unmatched blend of luxury, comfort, and heritage.
+                        </p>
+                        <p style="margin-bottom: 2rem;">
+                            Recognized among the <strong>best hotels in Puri</strong>, our property features stunning <strong>sea-facing rooms</strong>, modern amenities, and world-class hospitality. From budget-friendly options to premium suites, we are dedicated to being the <strong>best family resort in Puri beach</strong>. 
+                        </p>
+                        <a href="#services" class="btn" style="background: transparent; color: var(--primary); border-color: var(--primary);">Discover Our Amenities</a>
+                    </div>
+                    <div style="flex: 1; min-width: 300px;">
+                        <img src="https://images.unsplash.com/photo-1542314831-c6a4d14d8373?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Hotel Sonali Palace Puri" loading="lazy" style="width: 100%; border-radius: 15px; box-shadow: 0 15px 40px rgba(0,0,0,0.15);">
+                    </div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="background: var(--glass-bg); padding: 4rem 2rem; border-radius: 20px; box-shadow: var(--glass-shadow); margin-top: 4rem;">
+                <h2 class="section-title">World-Class Facilities</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">Experience why we are ranked among the <strong>best family hotels in Puri with swimming pool</strong> and luxury amenities.</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center;">
+                    <div style="padding: 1.5rem;">
+                        <i class="fas fa-swimming-pool" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Infinity Pool</h4>
+                        <p style="font-size: 0.9rem;">Sea-facing relaxation.</p>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <i class="fas fa-utensils" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Multi-Cuisine Dining</h4>
+                        <p style="font-size: 0.9rem;">Authentic Odia & Global tastes.</p>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <i class="fas fa-wifi" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">High-Speed WiFi</h4>
+                        <p style="font-size: 0.9rem;">Stay connected seamlessly.</p>
+                    </div>
+                    <div style="padding: 1.5rem;">
+                        <i class="fas fa-parking" style="font-size: 3rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Secure Parking</h4>
+                        <p style="font-size: 0.9rem;">Safe, 24/7 monitored space.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="margin-top: 4rem;">
+                <h2 class="section-title">Luxurious Stays</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">From <strong>budget hotels near puri beach</strong> to premium <strong>sea facing hotels in puri</strong>, find your perfect retreat.</p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    
+                    <div class="glass-panel" style="overflow: hidden; transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Premium Sea View Room Puri" loading="lazy" style="width: 100%; height: 250px; object-fit: cover;">
+                        <div style="padding: 1.5rem;">
+                            <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Premium Sea View Suite</h3>
+                            <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #555;">Wake up to the ocean. Features a private balcony, king-sized bed, and modern bath.</p>
+                            <div style="display: flex; gap: 10px; margin-bottom: 1rem; color: var(--secondary); font-size: 1.2rem;">
+                                <i class="fas fa-tv" title="Smart TV"></i>
+                                <i class="fas fa-wind" title="Air Conditioning"></i>
+                                <i class="fas fa-coffee" title="Tea/Coffee Maker"></i>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.2rem;">₹4,500 <span style="font-size: 0.8rem; font-weight: 400;">/ night</span></span>
+                                <a href="#rooms" class="btn" style="padding: 8px 15px; font-size: 0.9rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel" style="overflow: hidden; transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='translateY(-10px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Deluxe Family Room Puri" loading="lazy" style="width: 100%; height: 250px; object-fit: cover;">
+                        <div style="padding: 1.5rem;">
+                            <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Deluxe Family Room</h3>
+                            <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #555;">Spacious and comfortable, ideal for family vacations. Just steps from the beach.</p>
+                            <div style="display: flex; gap: 10px; margin-bottom: 1rem; color: var(--secondary); font-size: 1.2rem;">
+                                <i class="fas fa-tv" title="Smart TV"></i>
+                                <i class="fas fa-wind" title="Air Conditioning"></i>
+                                <i class="fas fa-bed" title="Extra Bed Available"></i>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <span style="font-weight: 600; font-size: 1.2rem;">₹2,800 <span style="font-size: 0.8rem; font-weight: 400;">/ night</span></span>
+                                <a href="#rooms" class="btn" style="padding: 8px 15px; font-size: 0.9rem;">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="#rooms" class="btn" style="background: transparent; color: var(--primary); border-color: var(--primary);">Explore All Categories</a>
+                </div>
+            </div>
+            <div class="container reveal" style="margin-top: 2rem;">
+                <h2 class="section-title">Explore Puri</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">Perfectly located among <strong>hotels near jagannath temple puri</strong> and the scenic <strong>puri marine drive</strong>.</p>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+                    <div class="glass-panel" style="flex: 1; min-width: 250px; padding: 2rem; border-left: 4px solid var(--secondary);">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;"><i class="fas fa-om" style="color: var(--secondary); margin-right: 10px;"></i>Sri Jagannath Temple</h4>
+                        <p style="font-size: 0.9rem; color: #555;">Approx. 1.5 km away. A short, convenient ride from the hotel lobby to the divine temple gates.</p>
+                    </div>
+                    <div class="glass-panel" style="flex: 1; min-width: 250px; padding: 2rem; border-left: 4px solid var(--secondary);">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;"><i class="fas fa-umbrella-beach" style="color: var(--secondary); margin-right: 10px;"></i>Golden Beach</h4>
+                        <p style="font-size: 0.9rem; color: #555;">Only 200 meters away. Step out and immediately enjoy the pristine sands of the Bay of Bengal.</p>
+                    </div>
+                    <div class="glass-panel" style="flex: 1; min-width: 250px; padding: 2rem; border-left: 4px solid var(--secondary);">
+                        <h4 style="font-size: 1.3rem; margin-bottom: 0.5rem;"><i class="fas fa-road" style="color: var(--secondary); margin-right: 10px;"></i>Marine Drive</h4>
+                        <p style="font-size: 0.9rem; color: #555;">Begins 3 km away. Perfect for a scenic evening drive connecting Puri to Konark.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="margin-top: 4rem; background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover fixed; border-radius: 20px; padding: 4rem 2rem; position: relative;">
+                <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(10, 37, 64, 0.85); border-radius: 20px;"></div>
+                
+                <div style="position: relative; z-index: 1;">
+                    <h2 class="section-title" style="color: #fff;">Guest Experiences</h2>
+                    <p style="text-align: center; margin-bottom: 3rem; color: #ddd;">See what our guests say about one of the <strong>best hotels in puri</strong>.</p>
+                    
+                    <div style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center;">
+                        <div class="glass-panel" style="flex: 1; min-width: 300px; max-width: 400px; padding: 2rem; background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                            <div style="color: var(--secondary); margin-bottom: 1rem; font-size: 1.2rem;">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p style="color: #fff; font-style: italic; margin-bottom: 1.5rem;">"Absolutely the <strong>best family resort puri beach</strong> has to offer. The kids loved the pool, and the sea-facing view from our balcony was breathtaking. Highly recommend!"</p>
+                            <h4 style="color: var(--secondary); font-family: 'Poppins';">- Rajesh M. (Kolkata)</h4>
+                        </div>
+                        <div class="glass-panel" style="flex: 1; min-width: 300px; max-width: 400px; padding: 2rem; background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2);">
+                            <div style="color: var(--secondary); margin-bottom: 1rem; font-size: 1.2rem;">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p style="color: #fff; font-style: italic; margin-bottom: 1.5rem;">"We were looking for <strong>budget hotels in puri near beach</strong> but felt like we got luxury! Perfect location near Jagannath Temple and spotless rooms."</p>
+                            <h4 style="color: var(--secondary); font-family: 'Poppins';">- Sunita D. (Bhubaneswar)</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="margin-top: 4rem;">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">Helpful information for planning your stay at <strong>sea beach hotels in puri</strong>.</p>
+                
+                <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem;">
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: var(--primary);"><i class="fas fa-question-circle" style="color: var(--secondary); margin-right: 10px;"></i> How far is Hotel Sonali Palace from the Jagannath Temple?</h4>
+                        <p style="font-size: 0.95rem; color: #444;">We are one of the most conveniently located <strong>hotels near jagannath temple puri</strong>. The temple is just a short 1.5 km drive or auto-rickshaw ride away from our Gopalballav Road property.</p>
+                    </div>
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: var(--primary);"><i class="fas fa-question-circle" style="color: var(--secondary); margin-right: 10px;"></i> Do you have sea-facing rooms available?</h4>
+                        <p style="font-size: 0.95rem; color: #444;">Yes! We take pride in being one of the top <strong>sea facing hotels in puri</strong>. Many of our premium suites and deluxe rooms offer uninterrupted views of the Bay of Bengal.</p>
+                    </div>
+                    <div class="glass-panel" style="padding: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem; color: var(--primary);"><i class="fas fa-question-circle" style="color: var(--secondary); margin-right: 10px;"></i> Is this a good hotel for families with kids?</h4>
+                        <p style="font-size: 0.95rem; color: #444;">Absolutely. Ranked as a top <strong>family hotel in puri with swimming pool</strong>, we offer spacious family rooms, a safe environment, kid-friendly meals, and close proximity to the beach.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container reveal" style="margin-top: 2rem; margin-bottom: 4rem; text-align: center;">
+                <h2 class="section-title">Find Us in Puri</h2>
+                <p style="margin-bottom: 2rem;">Gopalballav road, hotel lane, Puri, Odisha 752001</p>
+                <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <a href="#contact" class="btn"><i class="fas fa-map-marker-alt" style="margin-right: 8px;"></i> View Full Map</a>
+                    <a href="tel:+919813474426" class="btn" style="background: transparent; color: var(--primary); border-color: var(--primary);"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i> +91 9813474426</a>
+                </div>
+            </div>
+
+        </section> <section id="rooms" class="page-section">
+            <div class="hero" style="height: 50vh; background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.7)), url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+                <h1 style="font-size: 3rem;">Our Luxurious Rooms</h1>
+            </div>
+            
+            <div class="container reveal">
+                <p style="text-align: center; margin-bottom: 3rem; font-size: 1.1rem;">Discover why we are rated among the <strong>best hotels in puri</strong>. All rooms feature premium bedding, pristine bathrooms, and high-speed WiFi.</p>
+                
+                <div class="glass-panel" style="display: flex; flex-wrap: wrap; margin-bottom: 3rem; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" style="flex: 1; min-width: 300px; object-fit: cover;" alt="Sea Facing Hotels in Puri">
+                    <div style="flex: 1; min-width: 300px; padding: 2rem;">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Premium Sea View Suite</h3>
+                        <p style="margin-bottom: 1rem; color: #555;">Our flagship suite offering panoramic views of the Bay of Bengal. Features a king-sized luxury bed, a spacious attached bathroom with a rain shower and premium toiletries, and a private sea-facing balcony.</p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 1.2rem; color: #444;">
+                            <li>Max Occupancy: 2 Adults, 1 Child</li>
+                            <li>Complimentary Breakfast</li>
+                            <li>In-room Safe & Mini Fridge</li>
+                        </ul>
+                        <h4 style="color: var(--secondary); font-size: 1.5rem; margin-bottom: 1rem;">₹4,500 / night</h4>
+                        <button onclick="bookSpecificRoom('Premium Sea View Suite')" class="btn">Book via WhatsApp</button>
+                    </div>
+                </div>
+
+                <div class="glass-panel" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; margin-bottom: 3rem; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" style="flex: 1; min-width: 300px; object-fit: cover;" alt="Budget Hotels in Puri near Beach">
+                    <div style="flex: 1; min-width: 300px; padding: 2rem;">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Deluxe Family Room</h3>
+                        <p style="margin-bottom: 1rem; color: #555;">The perfect choice for families looking for <strong>budget hotels near puri beach</strong> without compromising on luxury. Features two queen beds, a large modern bathroom, and ample wardrobe space.</p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 1.2rem; color: #444;">
+                            <li>Max Occupancy: 4 Adults</li>
+                            <li>Smart TV with Streaming Services</li>
+                            <li>24/7 Room Service</li>
+                        </ul>
+                        <h4 style="color: var(--secondary); font-size: 1.5rem; margin-bottom: 1rem;">₹2,800 / night</h4>
+                        <button onclick="bookSpecificRoom('Deluxe Family Room')" class="btn">Book via WhatsApp</button>
+                    </div>
+                </div>
+                
+                <div class="glass-panel" style="padding: 2rem; background: rgba(212, 175, 55, 0.1); border-color: var(--secondary);">
+                    <h4 style="color: var(--primary); margin-bottom: 0.5rem;">Standard Hotel Policies</h4>
+                    <p style="font-size: 0.9rem; color: #555;"><strong>Check-in:</strong> 10:00 AM | <strong>Check-out:</strong> 08:00 AM. Valid Govt ID required for all guests. Unmarried couples policy applies as per local regulations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="page-section">
+            <div class="hero" style="height: 50vh; background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.7)), url('https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+                <h1 style="font-size: 3rem;">Services & Sightseeing</h1>
+            </div>
+
+            <div class="container reveal">
+                <h2 class="section-title">In-House Services</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+                    <div class="glass-panel" style="padding: 2rem; text-align: center;">
+                        <i class="fas fa-utensils" style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h3>Oceanic Restaurant</h3>
+                        <p style="font-size: 0.9rem; margin-top: 1rem; color: #555;">Enjoy authentic Odia thalis, fresh coastal seafood, and North Indian delicacies at our multi-cuisine restaurant.</p>
+                    </div>
+                    <div class="glass-panel" style="padding: 2rem; text-align: center;">
+                        <i class="fas fa-car" style="font-size: 2.5rem; color: var(--secondary); margin-bottom: 1rem;"></i>
+                        <h3>24/7 Travel Desk</h3>
+                        <p style="font-size: 0.9rem; margin-top: 1rem; color: #555;">Car rentals, airport/railway station pick-up and drop, and guided temple tours arranged instantly.</p>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Nearby Attractions</h2>
+                <p style="text-align: center; margin-bottom: 3rem;">Explore the rich heritage around <strong>Puri Marine Drive</strong> and beyond.</p>
+                <div class="glass-panel" style="padding: 2rem; overflow-x: auto;">
+                    <table style="width: 100%; min-width: 600px; border-collapse: collapse; text-align: left;">
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <th style="padding: 15px;">Destination</th>
+                            <th style="padding: 15px;">Distance</th>
+                            <th style="padding: 15px;">Highlights</th>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 15px; font-weight: 600;">Sri Jagannath Temple</td>
+                            <td style="padding: 15px;">1.5 km</td>
+                            <td style="padding: 15px;">One of the Char Dham pilgrimage sites.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 15px; font-weight: 600;">Golden Beach</td>
+                            <td style="padding: 15px;">200 m</td>
+                            <td style="padding: 15px;">Blue Flag certified, pristine sea beach.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 15px; font-weight: 600;">Konark Sun Temple</td>
+                            <td style="padding: 15px;">35 km</td>
+                            <td style="padding: 15px;">UNESCO World Heritage Site via Marine Drive.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px; font-weight: 600;">Chilika Lake</td>
+                            <td style="padding: 15px;">50 km</td>
+                            <td style="padding: 15px;">Asia's largest brackish water lagoon; dolphin sighting.</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section id="gallery" class="page-section">
+            <div class="hero" style="height: 50vh; background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.7)), url('https://images.unsplash.com/photo-1563911302283-d2bc129e7570?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+                <h1 style="font-size: 3rem;">Photo Gallery</h1>
+            </div>
+            <div class="container reveal">
+                <p style="text-align: center; margin-bottom: 1rem;">Take a visual tour of one of the <strong>best family resorts in puri beach</strong>.</p>
+                <p style="text-align: center; margin-bottom: 3rem; color: var(--secondary); font-style: italic;">Share your memories with us using #SonaliPalacePuri</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 15px;">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Resort Facade" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Swimming Pool" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Luxury Bed" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                    <img src="https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Restaurant Food" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Puri Beach View" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" loading="lazy" alt="Bathroom Interior" style="width: 100%; height: 250px; object-fit: cover; border-radius: 10px; transition: 0.3s;" onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page-section">
+            <div class="hero" style="height: 50vh; background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.7)), url('https://images.unsplash.com/photo-1520699049698-acd2fcc08c39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+                <h1 style="font-size: 3rem;">Contact & Location</h1>
+            </div>
+
+            <div class="container reveal" style="display: flex; flex-wrap: wrap; gap: 3rem;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-family: 'Playfair Display'; color: var(--primary); margin-bottom: 1.5rem;">Get In Touch</h2>
+                    <p style="margin-bottom: 2rem; color: #555;">Ready to book your stay at the <strong>best hotels in puri</strong>? Reach out to us directly for the best rates and offers.</p>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-map-marker-alt" style="color: var(--secondary); font-size: 1.5rem; width: 30px;"></i>
+                        <span style="font-weight: 500;">Gopalballav road, hotel lane, Puri, Odisha 752001</span>
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <i class="fas fa-phone-alt" style="color: var(--secondary); font-size: 1.5rem; width: 30px;"></i>
+                        <a href="tel:+919813474426" style="text-decoration: none; color: var(--text-dark); font-weight: 500;">+91 9813474426</a>
+                    </div>
+                    
+                    <div class="glass-panel" style="padding: 2rem; margin-top: 2rem;">
+                        <form onsubmit="event.preventDefault(); alert('Message sent! We will contact you soon.');">
+                            <input type="text" placeholder="Your Name" aria-label="Your Name" required style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; font-family: 'Poppins';">
+                            <input type="tel" placeholder="Phone Number" aria-label="Phone Number" required style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; font-family: 'Poppins';">
+                            <textarea placeholder="Your Message or Query" aria-label="Your Message" rows="4" required style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; font-family: 'Poppins';"></textarea>
+                            <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="font-family: 'Playfair Display'; color: var(--primary); margin-bottom: 1.5rem;">Our Exact Location</h2>
+                    <iframe src="https://maps.google.com/maps?q=Gopalballav%20road,%20hotel%20lane,%20Puri,%20Odisha%20752001&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="400" style="border:0; border-radius: 15px; box-shadow: var(--glass-shadow);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Hotel Sonali Palace"></iframe>
+                    
+                    <div style="margin-top: 2rem; display: flex; gap: 15px; justify-content: center; align-items: center; color: #888; font-size: 2rem;">
+                        <i class="fab fa-cc-visa" title="Visa Accepted"></i>
+                        <i class="fab fa-cc-mastercard" title="Mastercard Accepted"></i>
+                        <i class="fas fa-shield-alt" title="Secure Booking" style="color: var(--secondary);"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="legal" class="page-section">
+            <div class="hero" style="height: 40vh; background: var(--primary);">
+                <h1 style="font-size: 3rem;">Legal & Policies</h1>
+            </div>
+            <div class="container reveal">
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">Privacy Policy & Terms</h2>
+                <p style="color: #555; margin-bottom: 1.5rem;">At Hotel Sonali Palace, your privacy and security are our top priorities. We do not share your personal information or booking details with unauthorized third parties.</p>
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Cancellation Policy</h3>
+                <p style="color: #555; margin-bottom: 1.5rem;">Cancellations made 48 hours prior to the check-in date will receive a full refund. Cancellations made within 48 hours of check-in are subject to a one-night retention charge.</p>
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">House Rules</h3>
+                <ul style="color: #555; padding-left: 1.5rem;">
+                    <li>Check-in: 10:00 AM | Check-out: 08:00 AM.</li>
+                    <li>Valid Government ID is mandatory for all guests upon arrival.</li>
+                    <li>Pets are not allowed on the property.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <div style="background: var(--glass-bg); padding: 3rem 0; border-top: 1px solid var(--glass-border);">
+        <div class="container reveal" style="padding: 0; text-align: center; max-width: 600px;">
+            <h3 style="font-family: 'Playfair Display'; font-size: 2rem; color: var(--primary); margin-bottom: 1rem;">Unlock Secret VIP Rates</h3>
+            <p style="color: #555; margin-bottom: 1.5rem;">Join our exclusive guest list and instantly receive a 10% discount code for your direct booking.</p>
+            <form onsubmit="event.preventDefault(); alert('Thank you! Your 10% discount code is SONALIVIP10');" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <input type="email" placeholder="Enter your email address" aria-label="Email Address" required style="padding: 12px 20px; border: 1px solid #ccc; border-radius: 30px; font-family: 'Poppins'; flex: 1; min-width: 250px;">
+                <button type="submit" class="btn" style="border-radius: 30px;">Get My Discount</button>
+            </form>
+        </div>
+    </div>
+
+    <footer style="background: var(--primary); color: #fff; padding: 4rem 2rem 2rem 2rem;">
+        <div class="container footer-grid" style="padding: 0; display: flex; flex-wrap: wrap; gap: 3rem; margin-bottom: 3rem;">
+            <div style="flex: 1; min-width: 250px;">
+                <h3 style="font-family: 'Playfair Display'; font-size: 1.8rem; margin-bottom: 1rem; color: var(--secondary);">Hotel Sonali Palace</h3>
+                <p style="font-size: 0.9rem; color: #ccc; margin-bottom: 1.5rem;">The finest luxury sea facing hotel in Puri. Experience world-class hospitality, majestic views, and close proximity to the divine Jagannath Temple.</p>
+                <div style="display: flex; gap: 15px; font-size: 1.2rem;">
+                    <a href="#" aria-label="Facebook" style="color: #fff; transition: 0.3s;" onmouseover="this.style.color='var(--secondary)'" onmouseout="this.style.color='#fff'"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram" style="color: #fff; transition: 0.3s;" onmouseover="this.style.color='var(--secondary)'" onmouseout="this.style.color='#fff'"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter" style="color: #fff; transition: 0.3s;" onmouseover="this.style.color='var(--secondary)'" onmouseout="this.style.color='#fff'"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px;">
+                <h4 style="color: var(--secondary); margin-bottom: 1rem;">Quick Links</h4>
+                <ul style="list-style: none; color: #ccc; line-height: 2;">
+                    <li><a href="#home" style="color: inherit; text-decoration: none;">Home Lobby</a></li>
+                    <li><a href="#rooms" style="color: inherit; text-decoration: none;">Our Rooms & Rates</a></li>
+                    <li><a href="#services" style="color: inherit; text-decoration: none;">Sightseeing & Amenities</a></li>
+                    <li><a href="#legal" style="color: inherit; text-decoration: none;">Privacy & Policies</a></li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 250px;">
+                <h4 style="color: var(--secondary); margin-bottom: 1rem;">Popular Searches</h4>
+                <ul style="list-style: none; color: #ccc; line-height: 2; font-size: 0.85rem;">
+                    <li>Best family resort puri beach</li>
+                    <li>Hotels near jagannath temple puri</li>
+                    <li>Budget hotels in puri near beach</li>
+                    <li>Family hotels in puri with swimming pool</li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; color: #aaa; font-size: 0.9rem;">
+            © 2026 Hotel Sonali Palace, Puri. All Rights Reserved.
+        </div>
+    </footer>
+    <div class="fab-container">
+        <a href="https://wa.me/919813474426" target="_blank" class="fab fab-wa" title="Chat on WhatsApp" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919813474426" class="fab fab-call" title="Call Us Now" aria-label="Phone">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <div class="mobile-book-bar">
+        <div style="display: flex; flex-direction: column;">
+            <span style="font-size: 0.8rem; color: #555;">From ₹2,800 / night</span>
+            <span style="font-weight: 600; color: var(--primary);">Best Price Guaranteed</span>
+        </div>
+        <a href="#rooms" class="btn" style="padding: 10px 20px; font-size: 0.9rem;">Book Now</a>
+    </div>
+
+    <script>
+        // 1. Luxury Preloader Removal (Fires when all assets are fully loaded)
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            preloader.style.opacity = '0';
+            setTimeout(() => {
+                preloader.style.visibility = 'hidden';
+            }, 600);
+        });
+
+        // 2. Sticky Header & Mobile Menu Toggle
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-active');
+        });
+
+        // 3. Advanced SPA Routing (History API via Hash) & Dynamic Titles
+        const pages = document.querySelectorAll('.page-section');
+        const navItems = document.querySelectorAll('.nav-links a');
+        
+        const pageTitles = {
+            'home': 'Hotel Sonali Palace | Best Sea Beach Hotels in Puri',
+            'rooms': 'Our Luxurious Rooms | Hotel Sonali Palace',
+            'services': 'Services & Sightseeing | Hotel Sonali Palace',
+            'gallery': 'Photo Gallery | Hotel Sonali Palace',
+            'contact': 'Contact & Location | Hotel Sonali Palace',
+            'legal': 'Privacy Policy & Terms | Hotel Sonali Palace'
+        };
+
+        function handleRouting() {
+            let hash = window.location.hash.substring(1);
+            
+            // Default to home if no hash or invalid hash
+            if (!hash || !document.getElementById(hash)) {
+                hash = 'home';
+                window.history.replaceState(null, null, '#home');
+            }
+
+            // Hide all sections, show target section
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(hash).classList.add('active');
+
+            // Update browser tab title for SEO and shareability
+            document.title = pageTitles[hash] || pageTitles['home'];
+
+            // Update Active state on navigation menu
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if(item.getAttribute('href') === '#' + hash) {
+                    item.classList.add('active');
+                }
+            });
+
+            // Close mobile menu if open & scroll to top smoothly
+            navLinks.classList.remove('nav-active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Listen for URL changes (e.g., clicking back button or links)
+        window.addEventListener('hashchange', handleRouting);
+        // Run routing logic on initial page load
+        window.addEventListener('DOMContentLoaded', handleRouting);
+
+        // 4. Scroll Reveal Animations (Intersection Observer for high performance)
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Unobserve after revealing to save memory
+                }
+            });
+        }, { root: null, threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 5. Smart WhatsApp Booking Automation
+        const hotelPhone = "919813474426"; // Ensure country code is present without '+'
+
+        function smartWhatsAppBook() {
+            const checkin = document.getElementById('checkin-date').value;
+            const checkout = document.getElementById('checkout-date').value;
+            const guests = document.getElementById('guest-count').value;
+
+            let message = "Hello Hotel Sonali Palace team, I would like to check availability and rates.";
+            
+            // If dates are provided, inject them into the message
+            if (checkin && checkout) {
+                message = `Hello! I want to book a room at Hotel Sonali Palace from ${checkin} to ${checkout} for ${guests}. What are your best direct booking rates?`;
+            }
+            
+            const whatsappUrl = `https://wa.me/${hotelPhone}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        function bookSpecificRoom(roomName) {
+            const message = `Hello, I am interested in booking the ${roomName} at Hotel Sonali Palace. Can you please share the availability and confirm the rates?`;
+            const whatsappUrl = `https://wa.me/${hotelPhone}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
